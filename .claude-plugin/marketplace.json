@@ -1,0 +1,18 @@
+{
+  "name": "runescape-claude-plugin",
+  "owner": {
+    "name": "rfoong"
+  },
+  "metadata": {
+    "description": "Old school RuneScape text effects for Claude Code",
+    "homepage": "https://github.com/rfoong8983/runescape-claude-plugin"
+  },
+  "plugins": [
+    {
+      "name": "runescape-text",
+      "version": "1.0.0",
+      "source": ".",
+      "description": "Old school RuneScape text effects — flash, glow, wave, and scroll color cycling for iTerm2"
+    }
+  ]
+}
