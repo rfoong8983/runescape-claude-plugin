@@ -1,0 +1,10 @@
+{
+  "name": "runescape-text",
+  "description": "Old school RuneScape text effects — flash, glow, wave, and scroll color cycling for iTerm2",
+  "version": "1.0.0",
+  "author": {
+    "name": "rfoong"
+  },
+  "license": "MIT",
+  "keywords": ["runescape", "colors", "iterm2", "effects", "fun"]
+}
