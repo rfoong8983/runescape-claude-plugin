@@ -11,7 +11,10 @@
     {
       "name": "runescape-text",
       "version": "1.0.0",
-      "source": ".",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/rfoong8983/runescape-claude-plugin.git"
+      },
       "description": "Old school RuneScape text effects — flash, glow, wave, and scroll color cycling for iTerm2"
     }
   ]
